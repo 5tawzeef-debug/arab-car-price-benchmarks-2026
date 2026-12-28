@@ -1,0 +1,288 @@
+﻿iso2,country_en,country_ar,currency,make_en,make_ar,listings_count,median_price,p25_price,p75_price,median_model_year,snapshot_date,market_url
+LY,Libya,ليبيا,LYD,Hyundai,هيونداي,625,33500,23800,49201,2012,2026-12-27,https://branchcar.com/market/cluster/13/19/ar
+SA,"Saudi Arabia",السعودية,SAR,Toyota,تويوتا,547,77000,30000,124488,2023,2026-12-27,https://branchcar.com/market/cluster/1/47/ar
+LY,Libya,ليبيا,LYD,Kia,كيا,476,35625,24000,54850,2012,2026-12-27,https://branchcar.com/market/cluster/13/23/ar
+SA,"Saudi Arabia",السعودية,SAR,Hyundai,هيونداي,386,49000,25000,85761,2022,2026-12-27,https://branchcar.com/market/cluster/1/19/ar
+LB,Lebanon,لبنان,USD,"Mercedes Benz","مرسيدس بنز",370,21950,14700,29650,2018,2026-12-27,https://branchcar.com/market/cluster/9/212/ar
+PS,Palestine,فلسطين,ILS,Kia,كيا,326,51000,42000,80000,2018,2026-12-27,https://branchcar.com/market/cluster/16/23/ar
+PS,Palestine,فلسطين,ILS,Hyundai,هيونداي,307,57000,40000,89600,2017,2026-12-27,https://branchcar.com/market/cluster/16/19/ar
+AE,Emirates,الإمارات,AED,Toyota,تويوتا,301,41000,16000,90000,2015,2026-12-27,https://branchcar.com/market/cluster/3/47/ar
+SA,"Saudi Arabia",السعودية,SAR,"Mercedes Benz","مرسيدس بنز",299,225000,125000,335105,2023,2026-12-27,https://branchcar.com/market/cluster/1/212/ar
+SA,"Saudi Arabia",السعودية,SAR,Kia,كيا,253,46000,26000,82685,2023,2026-12-27,https://branchcar.com/market/cluster/1/23/ar
+AE,Emirates,الإمارات,AED,Nissan,نيسان,253,37999,14500,95000,2019,2026-12-27,https://branchcar.com/market/cluster/3/31/ar
+SA,"Saudi Arabia",السعودية,SAR,Nissan,نيسان,251,59800,27000,109625,2023,2026-12-27,https://branchcar.com/market/cluster/1/31/ar
+SA,"Saudi Arabia",السعودية,SAR,Ford,فورد,242,65000,25250,124931,2018,2026-12-27,https://branchcar.com/market/cluster/1/16/ar
+MA,Morocco,المغرب,MAD,Renault,رينو,230,138000,108000,173750,2020,2026-12-27,https://branchcar.com/market/cluster/15/37/ar
+PS,Palestine,فلسطين,ILS,Volkswagen,فولكسفاغن,227,59999,40000,82000,2015,2026-12-27,https://branchcar.com/market/cluster/16/213/ar
+EG,Egypt,مصر,EGP,"Mercedes Benz","مرسيدس بنز",223,3900000,2646500,5925000,2025,2026-12-27,https://branchcar.com/market/cluster/2/212/ar
+LY,Libya,ليبيا,LYD,Toyota,تويوتا,222,77000,42888,150000,2012,2026-12-27,https://branchcar.com/market/cluster/13/47/ar
+SA,"Saudi Arabia",السعودية,SAR,Lexus,لكزس,220,209000,93500,384500,2024,2026-12-27,https://branchcar.com/market/cluster/1/25/ar
+OM,Oman,"سلطنة عمان",OMR,Toyota,تويوتا,210,4175,2200,8725,2017,2026-12-27,https://branchcar.com/market/cluster/12/47/ar
+MA,Morocco,المغرب,MAD,Volkswagen,فولكسفاغن,204,214000,147250,291000,2019,2026-12-27,https://branchcar.com/market/cluster/15/213/ar
+LB,Lebanon,لبنان,USD,LandRover,"لاند روفر",203,29900,22200,43500,2018,2026-12-27,https://branchcar.com/market/cluster/9/39/ar
+SA,"Saudi Arabia",السعودية,SAR,Changan,شانجان,196,43000,27875,65500,2023,2026-12-27,https://branchcar.com/market/cluster/1/90/ar
+SA,"Saudi Arabia",السعودية,SAR,Chevorlet,شيفروليه,193,45000,16000,72000,2018,2026-12-27,https://branchcar.com/market/cluster/1/9/ar
+YE,Yemen,اليمن,YER,Toyota,تويوتا,186,1700000,912500,4000000,2007,2026-12-27,https://branchcar.com/market/cluster/11/47/ar
+PS,Palestine,فلسطين,ILS,skoda,سكودا,180,68000,48500,92000,2017,2026-12-27,https://branchcar.com/market/cluster/16/43/ar
+AE,Emirates,الإمارات,AED,"Mercedes Benz","مرسيدس بنز",176,101500,61250,185750,2019,2026-12-27,https://branchcar.com/market/cluster/3/212/ar
+MA,Morocco,المغرب,MAD,Hyundai,هيونداي,176,182000,129000,249000,2022,2026-12-27,https://branchcar.com/market/cluster/15/19/ar
+MA,Morocco,المغرب,MAD,Peugeot,بيجو,168,146500,105000,201250,2019,2026-12-27,https://branchcar.com/market/cluster/15/34/ar
+MA,Morocco,المغرب,MAD,"Mercedes Benz","مرسيدس بنز",167,345000,192500,480000,2019,2026-12-27,https://branchcar.com/market/cluster/15/212/ar
+SA,"Saudi Arabia",السعودية,SAR,Mazda,مازدا,162,56000,29125,76500,2021,2026-12-27,https://branchcar.com/market/cluster/1/27/ar
+SA,"Saudi Arabia",السعودية,SAR,GMC,"جي إم سي",151,150000,35000,213500,2023,2026-12-27,https://branchcar.com/market/cluster/1/17/ar
+OM,Oman,"سلطنة عمان",OMR,Nissan,نيسان,148,3300,1500,5550,2018,2026-12-27,https://branchcar.com/market/cluster/12/31/ar
+AE,Emirates,الإمارات,AED,Hyundai,هيونداي,135,25000,15000,55000,2017,2026-12-27,https://branchcar.com/market/cluster/3/19/ar
+EG,Egypt,مصر,EGP,Hyundai,هيونداي,123,670000,452500,1365000,2017,2026-12-27,https://branchcar.com/market/cluster/2/19/ar
+LY,Libya,ليبيا,LYD,"Mercedes Benz","مرسيدس بنز",119,40000,20000,87500,2010,2026-12-27,https://branchcar.com/market/cluster/13/212/ar
+MA,Morocco,المغرب,MAD,BMW,"بي إم دبليو",113,270000,193000,396000,2019,2026-12-27,https://branchcar.com/market/cluster/15/6/ar
+SA,"Saudi Arabia",السعودية,SAR,Honda,هوندا,112,46500,16875,85175,2018,2026-12-27,https://branchcar.com/market/cluster/1/1/ar
+PS,Palestine,فلسطين,ILS,SEAT,سيات,106,66750,49999,80750,2018,2026-12-27,https://branchcar.com/market/cluster/16/42/ar
+AE,Emirates,الإمارات,AED,Kia,كيا,105,19999,14999,35000,2016,2026-12-27,https://branchcar.com/market/cluster/3/23/ar
+MA,Morocco,المغرب,MAD,Audi,أودي,102,292500,190250,400000,2020,2026-12-27,https://branchcar.com/market/cluster/15/5/ar
+LB,Lebanon,لبنان,USD,Jeep,جيب,102,18950,15275,23425,2018,2026-12-27,https://branchcar.com/market/cluster/9/22/ar
+LB,Lebanon,لبنان,USD,BMW,"بي إم دبليو",101,8000,5000,19800,2010,2026-12-27,https://branchcar.com/market/cluster/9/6/ar
+YE,Yemen,اليمن,YER,Hyundai,هيونداي,100,1005050,650000,1525000,2007,2026-12-27,https://branchcar.com/market/cluster/11/19/ar
+JO,Jordan,الأردن,JOD,Toyota,تويوتا,99,16500,9950,25600,2021,2026-12-27,https://branchcar.com/market/cluster/6/47/ar
+LY,Libya,ليبيا,LYD,BMW,"بي إم دبليو",99,35000,18250,55000,2011,2026-12-27,https://branchcar.com/market/cluster/13/6/ar
+AE,Emirates,الإمارات,AED,Lexus,لكزس,95,57500,28000,102500,2016,2026-12-27,https://branchcar.com/market/cluster/3/25/ar
+AE,Emirates,الإمارات,AED,Chevorlet,شيفروليه,94,27750,14500,68500,2017,2026-12-27,https://branchcar.com/market/cluster/3/9/ar
+MA,Morocco,المغرب,MAD,Ford,فورد,92,123000,105000,155000,2015,2026-12-27,https://branchcar.com/market/cluster/15/16/ar
+LB,Lebanon,لبنان,USD,Toyota,تويوتا,87,21500,14900,32750,2017,2026-12-27,https://branchcar.com/market/cluster/9/47/ar
+LB,Lebanon,لبنان,USD,Nissan,نيسان,87,9000,7000,15900,2017,2026-12-27,https://branchcar.com/market/cluster/9/31/ar
+EG,Egypt,مصر,EGP,Kia,كيا,86,1260000,648750,2037500,2021,2026-12-27,https://branchcar.com/market/cluster/2/23/ar
+PS,Palestine,فلسطين,ILS,BMW,"بي إم دبليو",84,147000,87499,232500,2018,2026-12-27,https://branchcar.com/market/cluster/16/6/ar
+PS,Palestine,فلسطين,ILS,"Mercedes Benz","مرسيدس بنز",84,107500,62000,158750,2015,2026-12-27,https://branchcar.com/market/cluster/16/212/ar
+LB,Lebanon,لبنان,USD,Kia,كيا,83,12000,8950,15000,2018,2026-12-27,https://branchcar.com/market/cluster/9/23/ar
+EG,Egypt,مصر,EGP,BMW,"بي إم دبليو",78,3012500,1155000,4400000,2023,2026-12-27,https://branchcar.com/market/cluster/2/6/ar
+AE,Emirates,الإمارات,AED,Ford,فورد,78,26000,14000,67750,2017,2026-12-27,https://branchcar.com/market/cluster/3/16/ar
+MA,Morocco,المغرب,MAD,Fiat,فيات,76,122500,87000,143500,2020,2026-12-27,https://branchcar.com/market/cluster/15/15/ar
+MA,Morocco,المغرب,MAD,Opel,أوبل,73,169000,148000,200000,2022,2026-12-27,https://branchcar.com/market/cluster/15/32/ar
+EG,Egypt,مصر,EGP,Nissan,نيسان,69,700000,575000,880000,2022,2026-12-27,https://branchcar.com/market/cluster/2/31/ar
+MA,Morocco,المغرب,MAD,Toyota,تويوتا,66,158000,102500,213000,2020,2026-12-27,https://branchcar.com/market/cluster/15/47/ar
+MA,Morocco,المغرب,MAD,Kia,كيا,66,172500,107250,233750,2022,2026-12-27,https://branchcar.com/market/cluster/15/23/ar
+AE,Emirates,الإمارات,AED,BMW,"بي إم دبليو",65,98000,40000,169000,2019,2026-12-27,https://branchcar.com/market/cluster/3/6/ar
+AE,Emirates,الإمارات,AED,LandRover,"لاند روفر",64,95000,58000,182389,2020,2026-12-27,https://branchcar.com/market/cluster/3/39/ar
+JO,Jordan,الأردن,JOD,"Mercedes Benz","مرسيدس بنز",64,23850,11350,40425,2019,2026-12-27,https://branchcar.com/market/cluster/6/212/ar
+JO,Jordan,الأردن,JOD,Hyundai,هيونداي,63,9800,6925,13600,2018,2026-12-27,https://branchcar.com/market/cluster/6/19/ar
+LY,Libya,ليبيا,LYD,Genesis,جينيسيس,63,37200,31100,54950,2013,2026-12-27,https://branchcar.com/market/cluster/13/220/ar
+EG,Egypt,مصر,EGP,Toyota,تويوتا,62,1205000,652500,2777500,2022,2026-12-27,https://branchcar.com/market/cluster/2/47/ar
+MA,Morocco,المغرب,MAD,Dacia,داتشيا,62,136500,120000,164500,2022,2026-12-27,https://branchcar.com/market/cluster/15/11/ar
+LB,Lebanon,لبنان,USD,Porsche,بورش,62,43650,25350,60496,2018,2026-12-27,https://branchcar.com/market/cluster/9/35/ar
+MA,Morocco,المغرب,MAD,LandRover,"لاند روفر",61,285000,220000,332000,2019,2026-12-27,https://branchcar.com/market/cluster/15/39/ar
+YE,Yemen,اليمن,YER,Daewoo,دايو,60,1500000,962500,2200000,2010,2026-12-27,https://branchcar.com/market/cluster/11/12/ar
+MA,Morocco,المغرب,MAD,Jeep,جيب,60,197500,158000,235000,2019,2026-12-27,https://branchcar.com/market/cluster/15/22/ar
+EG,Egypt,مصر,EGP,Renault,رينو,58,600000,366250,871250,2018,2026-12-27,https://branchcar.com/market/cluster/2/37/ar
+LB,Lebanon,لبنان,USD,Hyundai,هيونداي,58,10950,7863,14975,2016,2026-12-27,https://branchcar.com/market/cluster/9/19/ar
+SA,"Saudi Arabia",السعودية,SAR,BMW,"بي إم دبليو",57,135000,40000,247500,2021,2026-12-27,https://branchcar.com/market/cluster/1/6/ar
+LB,Lebanon,لبنان,USD,Audi,أودي,57,22000,8000,36000,2017,2026-12-27,https://branchcar.com/market/cluster/9/5/ar
+PS,Palestine,فلسطين,ILS,Peugeot,بيجو,56,35000,20750,45000,2013,2026-12-27,https://branchcar.com/market/cluster/16/34/ar
+LY,Libya,ليبيا,LYD,Samsung,سامسونج,55,15500,11350,24400,2006,2026-12-27,https://branchcar.com/market/cluster/13/41/ar
+AE,Emirates,الإمارات,AED,Mercedes,مرسيدس,54,55000,20500,103500,2015,2026-12-27,https://branchcar.com/market/cluster/3/28/ar
+JO,Jordan,الأردن,JOD,BYD,"بي واي دي",53,20300,16200,26900,2026,2026-12-27,https://branchcar.com/market/cluster/6/71/ar
+EG,Egypt,مصر,EGP,skoda,سكودا,52,2250000,1825000,2512500,2024,2026-12-27,https://branchcar.com/market/cluster/2/43/ar
+EG,Egypt,مصر,EGP,MG,"ام جي",51,1000000,797500,1175000,2026,2026-12-27,https://branchcar.com/market/cluster/2/91/ar
+SA,"Saudi Arabia",السعودية,SAR,LandRover,"لاند روفر",50,262500,90750,433750,2023,2026-12-27,https://branchcar.com/market/cluster/1/39/ar
+EG,Egypt,مصر,EGP,Chevorlet,شيفروليه,49,550000,365000,810000,2018,2026-12-27,https://branchcar.com/market/cluster/2/9/ar
+OM,Oman,"سلطنة عمان",OMR,Lexus,لكزس,49,6500,3400,13900,2018,2026-12-27,https://branchcar.com/market/cluster/12/25/ar
+LB,Lebanon,لبنان,USD,Chevorlet,شيفروليه,49,12000,7000,24500,2016,2026-12-27,https://branchcar.com/market/cluster/9/9/ar
+EG,Egypt,مصر,EGP,Chery,شيري,47,825000,620000,1100000,2025,2026-12-27,https://branchcar.com/market/cluster/2/58/ar
+MA,Morocco,المغرب,MAD,Citroen,ستروين,47,140000,116500,182500,2019,2026-12-27,https://branchcar.com/market/cluster/15/8/ar
+BH,Bahrain,البحرين,BHD,Toyota,تويوتا,46,5925,3613,7300,2015,2026-12-27,https://branchcar.com/market/cluster/8/47/ar
+LY,Libya,ليبيا,LYD,Volkswagen,فولكسفاغن,46,23750,12125,38125,2009,2026-12-27,https://branchcar.com/market/cluster/13/213/ar
+JO,Jordan,الأردن,JOD,Kia,كيا,45,9800,7100,15250,2019,2026-12-27,https://branchcar.com/market/cluster/6/23/ar
+JO,Jordan,الأردن,JOD,LandRover,"لاند روفر",44,48750,30400,56000,2020,2026-12-27,https://branchcar.com/market/cluster/6/39/ar
+PS,Palestine,فلسطين,ILS,Ford,فورد,43,27000,23500,29750,2013,2026-12-27,https://branchcar.com/market/cluster/16/16/ar
+EG,Egypt,مصر,EGP,Peugeot,بيجو,41,1050000,580000,1400000,2018,2026-12-27,https://branchcar.com/market/cluster/2/34/ar
+OM,Oman,"سلطنة عمان",OMR,"Mercedes Benz","مرسيدس بنز",41,7500,4200,12800,2017,2026-12-27,https://branchcar.com/market/cluster/12/212/ar
+MA,Morocco,المغرب,MAD,Nissan,نيسان,41,160000,130000,207000,2019,2026-12-27,https://branchcar.com/market/cluster/15/31/ar
+LY,Libya,ليبيا,LYD,Nissan,نيسان,40,17500,11650,89500,2008,2026-12-27,https://branchcar.com/market/cluster/13/31/ar
+PS,Palestine,فلسطين,ILS,Opel,أوبل,40,23500,19875,35250,2013,2026-12-27,https://branchcar.com/market/cluster/16/32/ar
+OM,Oman,"سلطنة عمان",OMR,Honda,هوندا,39,4400,2100,6500,2017,2026-12-27,https://branchcar.com/market/cluster/12/1/ar
+MA,Morocco,المغرب,MAD,SEAT,سيات,39,190000,163000,302500,2022,2026-12-27,https://branchcar.com/market/cluster/15/42/ar
+YE,Yemen,اليمن,YER,Suzuki,سوزوكي,38,1450000,825000,2843750,2005,2026-12-27,https://branchcar.com/market/cluster/11/46/ar
+MA,Morocco,المغرب,MAD,skoda,سكودا,38,229500,170250,274250,2021,2026-12-27,https://branchcar.com/market/cluster/15/43/ar
+SA,"Saudi Arabia",السعودية,SAR,GEELY,جيلي,37,37500,30000,58730,2024,2026-12-27,https://branchcar.com/market/cluster/1/59/ar
+JO,Jordan,الأردن,JOD,BMW,"بي إم دبليو",37,27500,19900,36000,2018,2026-12-27,https://branchcar.com/market/cluster/6/6/ar
+SA,"Saudi Arabia",السعودية,SAR,MG,"ام جي",36,41738,38000,51635,2025,2026-12-27,https://branchcar.com/market/cluster/1/91/ar
+IQ,Iraq,العراق,IQD,yamaha,ياماها,36,712500,537500,950000,2011,2026-12-27,https://branchcar.com/market/cluster/7/186/ar
+LY,Libya,ليبيا,LYD,Dodge,دودج,36,54750,45250,82500,2014,2026-12-27,https://branchcar.com/market/cluster/13/14/ar
+AE,Emirates,الإمارات,AED,Jeep,جيب,35,58900,35000,110000,2020,2026-12-27,https://branchcar.com/market/cluster/3/22/ar
+OM,Oman,"سلطنة عمان",OMR,Mitsubishi,ميتسوبيشي,35,2850,2275,3925,2015,2026-12-27,https://branchcar.com/market/cluster/12/29/ar
+EG,Egypt,مصر,EGP,Mitsubishi,ميتسوبيشي,34,625000,550000,1387500,2015,2026-12-27,https://branchcar.com/market/cluster/2/29/ar
+OM,Oman,"سلطنة عمان",OMR,Jeep,جيب,34,4750,3600,7800,2016,2026-12-27,https://branchcar.com/market/cluster/12/22/ar
+SA,"Saudi Arabia",السعودية,SAR,Dodge,دودج,33,63000,41500,253000,2016,2026-12-27,https://branchcar.com/market/cluster/1/14/ar
+LB,Lebanon,لبنان,USD,Volkswagen,فولكسفاغن,33,8800,6500,13400,2013,2026-12-27,https://branchcar.com/market/cluster/9/213/ar
+SA,"Saudi Arabia",السعودية,SAR,Isuzu,إيسوزو,32,86125,80725,108269,2026,2026-12-27,https://branchcar.com/market/cluster/1/20/ar
+YE,Yemen,اليمن,YER,Kia,كيا,32,1175000,850000,1500000,2009,2026-12-27,https://branchcar.com/market/cluster/11/23/ar
+OM,Oman,"سلطنة عمان",OMR,GMC,"جي إم سي",32,7400,3650,11725,2019,2026-12-27,https://branchcar.com/market/cluster/12/17/ar
+PS,Palestine,فلسطين,ILS,Jeep,جيب,32,180000,87375,228500,2022,2026-12-27,https://branchcar.com/market/cluster/16/22/ar
+SA,"Saudi Arabia",السعودية,SAR,Haval,هافال,31,136800,91258,142300,2027,2026-12-27,https://branchcar.com/market/cluster/1/161/ar
+SA,"Saudi Arabia",السعودية,SAR,GAC,"جي أي سي",31,66000,46000,73140,2025,2026-12-27,https://branchcar.com/market/cluster/1/159/ar
+BH,Bahrain,البحرين,BHD,Nissan,نيسان,31,4700,2100,6400,2015,2026-12-27,https://branchcar.com/market/cluster/8/31/ar
+OM,Oman,"سلطنة عمان",OMR,BMW,"بي إم دبليو",31,5000,3125,11200,2017,2026-12-27,https://branchcar.com/market/cluster/12/6/ar
+MA,Morocco,المغرب,MAD,Volvo,فولفو,31,245000,182500,302500,2020,2026-12-27,https://branchcar.com/market/cluster/15/49/ar
+LB,Lebanon,لبنان,USD,MINI,ميني,31,17500,10350,21900,2018,2026-12-27,https://branchcar.com/market/cluster/9/67/ar
+AE,Emirates,الإمارات,AED,Mitsubishi,ميتسوبيشي,30,25000,17625,62500,2019,2026-12-27,https://branchcar.com/market/cluster/3/29/ar
+LB,Lebanon,لبنان,USD,Infiniti,انفنتي,30,13275,9775,17725,2016,2026-12-27,https://branchcar.com/market/cluster/9/84/ar
+IQ,Iraq,العراق,USD,Toyota,تويوتا,29,255000,66000,9425000,2019,2026-12-27,https://branchcar.com/market/cluster/7/47/ar
+LB,Lebanon,لبنان,USD,Mitsubishi,ميتسوبيشي,28,13000,9325,17750,2015,2026-12-27,https://branchcar.com/market/cluster/9/29/ar
+SA,"Saudi Arabia",السعودية,SAR,Jetour,جيتور,27,78200,72419,130051,2026,2026-12-27,https://branchcar.com/market/cluster/1/214/ar
+EG,Egypt,مصر,EGP,LandRover,"لاند روفر",27,5500000,4050000,10575000,2025,2026-12-27,https://branchcar.com/market/cluster/2/39/ar
+AE,Emirates,الإمارات,AED,Honda,هوندا,27,34000,21000,43000,2018,2026-12-27,https://branchcar.com/market/cluster/3/1/ar
+AE,Emirates,الإمارات,AED,Porsche,بورش,27,269999,68500,557000,2021,2026-12-27,https://branchcar.com/market/cluster/3/35/ar
+OM,Oman,"سلطنة عمان",OMR,Chevorlet,شيفروليه,27,3150,1775,5500,2017,2026-12-27,https://branchcar.com/market/cluster/12/9/ar
+LY,Libya,ليبيا,LYD,Honda,هوندا,27,26000,12000,40000,2011,2026-12-27,https://branchcar.com/market/cluster/13/1/ar
+LB,Lebanon,لبنان,USD,Mazda,مازدا,27,18200,16250,21500,2019,2026-12-27,https://branchcar.com/market/cluster/9/27/ar
+LB,Lebanon,لبنان,USD,GMC,"جي إم سي",27,15500,12100,21000,2018,2026-12-27,https://branchcar.com/market/cluster/9/17/ar
+PS,Palestine,فلسطين,ILS,BYD,"بي واي دي",27,107999,105999,125000,2026,2026-12-27,https://branchcar.com/market/cluster/16/71/ar
+JO,Jordan,الأردن,JOD,Mitsubishi,ميتسوبيشي,26,8425,5613,11213,2015,2026-12-27,https://branchcar.com/market/cluster/6/29/ar
+OM,Oman,"سلطنة عمان",OMR,Ford,فورد,26,5650,2713,9900,2020,2026-12-27,https://branchcar.com/market/cluster/12/16/ar
+PS,Palestine,فلسطين,ILS,Audi,أودي,26,56000,34999,71500,2012,2026-12-27,https://branchcar.com/market/cluster/16/5/ar
+PS,Palestine,فلسطين,ILS,Nissan,نيسان,26,38500,35000,50000,2016,2026-12-27,https://branchcar.com/market/cluster/16/31/ar
+SA,"Saudi Arabia",السعودية,SAR,Jeep,جيب,25,160000,95000,189999,2023,2026-12-27,https://branchcar.com/market/cluster/1/22/ar
+EG,Egypt,مصر,EGP,others,أخرى,25,48000,27000,65000,2025,2026-12-27,https://branchcar.com/market/cluster/2/110/ar
+EG,Egypt,مصر,EGP,Opel,أوبل,25,675000,270000,900000,2017,2026-12-27,https://branchcar.com/market/cluster/2/32/ar
+EG,Egypt,مصر,EGP,Jeep,جيب,25,1750000,1170000,4350000,2018,2026-12-27,https://branchcar.com/market/cluster/2/22/ar
+MA,Morocco,المغرب,MAD,Porsche,بورش,25,660000,300000,780000,2020,2026-12-27,https://branchcar.com/market/cluster/15/35/ar
+LB,Lebanon,لبنان,USD,Jaguar,جاجوار,25,21800,18800,23000,2018,2026-12-27,https://branchcar.com/market/cluster/9/21/ar
+SA,"Saudi Arabia",السعودية,SAR,Mitsubishi,ميتسوبيشي,24,72500,28750,103586,2024,2026-12-27,https://branchcar.com/market/cluster/1/29/ar
+AE,Emirates,الإمارات,AED,Dodge,دودج,24,61500,34375,83500,2021,2026-12-27,https://branchcar.com/market/cluster/3/14/ar
+JO,Jordan,الأردن,JOD,Ford,فورد,24,11300,9138,15750,2016,2026-12-27,https://branchcar.com/market/cluster/6/16/ar
+MA,Morocco,المغرب,MAD,"Alfa Romeo","ألفا روميو",24,220500,148750,275750,2021,2026-12-27,https://branchcar.com/market/cluster/15/4/ar
+AE,Emirates,الإمارات,AED,Audi,أودي,23,92999,39500,143500,2021,2026-12-27,https://branchcar.com/market/cluster/3/5/ar
+AE,Emirates,الإمارات,AED,Volkswagen,فولكسفاغن,23,69900,38500,96950,2021,2026-12-27,https://branchcar.com/market/cluster/3/213/ar
+LY,Libya,ليبيا,LYD,yamaha,ياماها,23,13000,7000,17400,2025,2026-12-27,https://branchcar.com/market/cluster/13/186/ar
+LY,Libya,ليبيا,LYD,Ford,فورد,23,14000,9250,20444,2006,2026-12-27,https://branchcar.com/market/cluster/13/16/ar
+YE,Yemen,اليمن,USD,Daewoo,دايو,23,750975,575748,2503251,2010,2026-12-27,https://branchcar.com/market/cluster/11/12/ar
+LB,Lebanon,لبنان,USD,Renault,رينو,23,7800,6500,10500,2015,2026-12-27,https://branchcar.com/market/cluster/9/37/ar
+TN,Tunisia,تونس,TND,Volkswagen,فولكسفاغن,23,42000,28000,58500,2013,2026-12-27,https://branchcar.com/market/cluster/17/213/ar
+JO,Jordan,الأردن,JOD,Nissan,نيسان,22,8600,7413,16913,2019,2026-12-27,https://branchcar.com/market/cluster/6/31/ar
+MA,Morocco,المغرب,MAD,Honda,هوندا,22,82500,63000,128000,2012,2026-12-27,https://branchcar.com/market/cluster/15/1/ar
+SA,"Saudi Arabia",السعودية,SAR,Suzuki,سوزوكي,21,46000,28000,53749,2026,2026-12-27,https://branchcar.com/market/cluster/1/46/ar
+JO,Jordan,الأردن,JOD,Volkswagen,فولكسفاغن,21,23900,21500,26300,2022,2026-12-27,https://branchcar.com/market/cluster/6/213/ar
+IQ,Iraq,العراق,IQD,others,أخرى,21,600000,550000,1100000,2026,2026-12-27,https://branchcar.com/market/cluster/7/110/ar
+LY,Libya,ليبيا,LYD,Chevorlet,شيفروليه,21,22500,13000,42500,2010,2026-12-27,https://branchcar.com/market/cluster/13/9/ar
+TN,Tunisia,تونس,TND,Hyundai,هيونداي,21,40000,35900,47000,2021,2026-12-27,https://branchcar.com/market/cluster/17/19/ar
+SA,"Saudi Arabia",السعودية,SAR,Chery,شيري,20,39475,29000,51635,2024,2026-12-27,https://branchcar.com/market/cluster/1/58/ar
+EG,Egypt,مصر,EGP,BYD,"بي واي دي",20,1577500,550000,2800000,2026,2026-12-27,https://branchcar.com/market/cluster/2/71/ar
+AE,Emirates,الإمارات,AED,GMC,"جي إم سي",20,88500,60500,160500,2021,2026-12-27,https://branchcar.com/market/cluster/3/17/ar
+JO,Jordan,الأردن,JOD,Jetour,جيتور,20,29950,25450,36400,2026,2026-12-27,https://branchcar.com/market/cluster/6/214/ar
+EG,Egypt,مصر,EGP,Jetour,جيتور,19,1630000,1110000,1815000,2027,2026-12-27,https://branchcar.com/market/cluster/2/214/ar
+OM,Oman,"سلطنة عمان",OMR,MG,"ام جي",19,3750,3000,4500,2022,2026-12-27,https://branchcar.com/market/cluster/12/91/ar
+LY,Libya,ليبيا,LYD,Jeep,جيب,19,50000,23750,67500,2014,2026-12-27,https://branchcar.com/market/cluster/13/22/ar
+LB,Lebanon,لبنان,USD,Honda,هوندا,19,10750,6700,19000,2011,2026-12-27,https://branchcar.com/market/cluster/9/1/ar
+TN,Tunisia,تونس,TND,Kia,كيا,19,40700,33600,65500,2020,2026-12-27,https://branchcar.com/market/cluster/17/23/ar
+TN,Tunisia,تونس,TND,Renault,رينو,19,37000,29000,50750,2018,2026-12-27,https://branchcar.com/market/cluster/17/37/ar
+TN,Tunisia,تونس,TND,Peugeot,بيجو,19,35000,23000,52400,2018,2026-12-27,https://branchcar.com/market/cluster/17/34/ar
+AE,Emirates,الإمارات,AED,BYD,"بي واي دي",18,148500,95000,189500,2026,2026-12-27,https://branchcar.com/market/cluster/3/71/ar
+JO,Jordan,الأردن,JOD,Jeep,جيب,18,30500,17938,35350,2021,2026-12-27,https://branchcar.com/market/cluster/6/22/ar
+BH,Bahrain,البحرين,BHD,Lexus,لكزس,18,6500,5050,11125,2015,2026-12-27,https://branchcar.com/market/cluster/8/25/ar
+YE,Yemen,اليمن,USD,Chevorlet,شيفروليه,18,700910,625813,769750,2012,2026-12-27,https://branchcar.com/market/cluster/11/9/ar
+PS,Palestine,فلسطين,ILS,Citroen,ستروين,18,43000,35000,53250,2016,2026-12-27,https://branchcar.com/market/cluster/16/8/ar
+EG,Egypt,مصر,EGP,Honda,هوندا,17,270000,68000,590000,2009,2026-12-27,https://branchcar.com/market/cluster/2/1/ar
+EG,Egypt,مصر,EGP,GEELY,جيلي,17,1119000,980000,1230000,2027,2026-12-27,https://branchcar.com/market/cluster/2/59/ar
+AE,Emirates,الإمارات,AED,Infiniti,انفنتي,17,74000,39999,105000,2019,2026-12-27,https://branchcar.com/market/cluster/3/84/ar
+OM,Oman,"سلطنة عمان",OMR,Audi,أودي,17,5000,2500,6900,2016,2026-12-27,https://branchcar.com/market/cluster/12/5/ar
+LY,Libya,ليبيا,LYD,Lexus,لكزس,17,100000,23000,160000,2009,2026-12-27,https://branchcar.com/market/cluster/13/25/ar
+LB,Lebanon,لبنان,USD,Ford,فورد,17,12000,6900,18750,2015,2026-12-27,https://branchcar.com/market/cluster/9/16/ar
+LB,Lebanon,لبنان,USD,Peugeot,بيجو,17,3800,2900,7500,2008,2026-12-27,https://branchcar.com/market/cluster/9/34/ar
+LB,Lebanon,لبنان,USD,Subaru,سوبارو,17,16700,10000,17500,2018,2026-12-27,https://branchcar.com/market/cluster/9/45/ar
+IQ,Iraq,العراق,IQD,Kia,كيا,16,3800000,1925000,9725150,2020,2026-12-27,https://branchcar.com/market/cluster/7/23/ar
+TN,Tunisia,تونس,TND,"Mercedes Benz","مرسيدس بنز",16,71500,46625,147500,2019,2026-12-27,https://branchcar.com/market/cluster/17/212/ar
+PS,Palestine,فلسطين,ILS,Chevorlet,شيفروليه,16,20500,17250,32500,2011,2026-12-27,https://branchcar.com/market/cluster/16/9/ar
+EG,Egypt,مصر,EGP,"Car Rental and Delivery Service","تأجير سيارات وخدمة توصيل",15,5000,5000,5000,2026,2026-12-27,https://branchcar.com/market/cluster/2/202/ar
+EG,Egypt,مصر,EGP,Porsche,بورش,15,4500000,4100000,6025000,2022,2026-12-27,https://branchcar.com/market/cluster/2/35/ar
+EG,Egypt,مصر,EGP,Audi,أودي,15,3200000,2275000,4725000,2025,2026-12-27,https://branchcar.com/market/cluster/2/5/ar
+AE,Emirates,الإمارات,AED,Jetour,جيتور,15,114999,93000,186500,2026,2026-12-27,https://branchcar.com/market/cluster/3/214/ar
+AE,Emirates,الإمارات,AED,Suzuki,سوزوكي,15,26900,18750,40500,2023,2026-12-27,https://branchcar.com/market/cluster/3/46/ar
+QA,Qatar,قطر,QAR,Toyota,تويوتا,15,45000,24500,66000,2013,2026-12-27,https://branchcar.com/market/cluster/5/47/ar
+TN,Tunisia,تونس,TND,Citroen,ستروين,15,25400,12306,35500,2011,2026-12-27,https://branchcar.com/market/cluster/17/8/ar
+SA,"Saudi Arabia",السعودية,SAR,Renault,رينو,14,24000,17375,35250,2020,2026-12-27,https://branchcar.com/market/cluster/1/37/ar
+SA,"Saudi Arabia",السعودية,SAR,Genesis,جينيسيس,14,138000,116250,209250,2025,2026-12-27,https://branchcar.com/market/cluster/1/220/ar
+YE,Yemen,اليمن,YER,others,أخرى,14,750000,268000,1300000,2020,2026-12-27,https://branchcar.com/market/cluster/11/110/ar
+LY,Libya,ليبيا,LYD,Audi,أودي,14,47000,23000,96249,2014,2026-12-27,https://branchcar.com/market/cluster/13/5/ar
+MA,Morocco,المغرب,MAD,Suzuki,سوزوكي,14,93000,50500,132750,2016,2026-12-27,https://branchcar.com/market/cluster/15/46/ar
+LB,Lebanon,لبنان,USD,Suzuki,سوزوكي,14,11850,10625,15625,2018,2026-12-27,https://branchcar.com/market/cluster/9/46/ar
+LB,Lebanon,لبنان,USD,BYD,"بي واي دي",14,19500,18550,30625,2026,2026-12-27,https://branchcar.com/market/cluster/9/71/ar
+TN,Tunisia,تونس,TND,Ford,فورد,14,29500,20625,37375,2014,2026-12-27,https://branchcar.com/market/cluster/17/16/ar
+SA,"Saudi Arabia",السعودية,SAR,Audi,أودي,13,160000,50000,249000,2023,2026-12-27,https://branchcar.com/market/cluster/1/5/ar
+BH,Bahrain,البحرين,BHD,BMW,"بي إم دبليو",13,4500,1950,7500,2015,2026-12-27,https://branchcar.com/market/cluster/8/6/ar
+OM,Oman,"سلطنة عمان",OMR,Dodge,دودج,13,3700,2800,5640,2019,2026-12-27,https://branchcar.com/market/cluster/12/14/ar
+LY,Libya,ليبيا,LYD,Iveco,إيفيكو,13,90000,25000,200111,2002,2026-12-27,https://branchcar.com/market/cluster/13/128/ar
+LY,Libya,ليبيا,LYD,Daewoo,دايو,13,10500,7000,15500,2006,2026-12-27,https://branchcar.com/market/cluster/13/12/ar
+PS,Palestine,فلسطين,ILS,Mitsubishi,ميتسوبيشي,13,29999,29000,80000,2013,2026-12-27,https://branchcar.com/market/cluster/16/29/ar
+AE,Emirates,الإمارات,AED,Cadillac,كاديلاك,12,196500,51500,292500,2023,2026-12-27,https://branchcar.com/market/cluster/3/7/ar
+AE,Emirates,الإمارات,AED,Bentley,بنتلي,12,175000,100750,454000,2017,2026-12-27,https://branchcar.com/market/cluster/3/87/ar
+JO,Jordan,الأردن,JOD,Changan,شانجان,12,15625,9563,19500,2027,2026-12-27,https://branchcar.com/market/cluster/6/90/ar
+BH,Bahrain,البحرين,BHD,Honda,هوندا,12,4175,2288,5463,2017,2026-12-27,https://branchcar.com/market/cluster/8/1/ar
+OM,Oman,"سلطنة عمان",OMR,LandRover,"لاند روفر",12,3200,2263,5475,2014,2026-12-27,https://branchcar.com/market/cluster/12/39/ar
+MA,Morocco,المغرب,MAD,MINI,ميني,12,167500,143500,201250,2019,2026-12-27,https://branchcar.com/market/cluster/15/67/ar
+PS,Palestine,فلسطين,ILS,Fiat,فيات,12,25500,20000,36250,2014,2026-12-27,https://branchcar.com/market/cluster/16/15/ar
+PS,Palestine,فلسطين,ILS,Toyota,تويوتا,12,197500,111000,257500,2023,2026-12-27,https://branchcar.com/market/cluster/16/47/ar
+EG,Egypt,مصر,EGP,Volkswagen,فولكسفاغن,11,625000,362500,827500,2008,2026-12-27,https://branchcar.com/market/cluster/2/213/ar
+EG,Egypt,مصر,EGP,Suzuki,سوزوكي,11,625000,597500,942500,2024,2026-12-27,https://branchcar.com/market/cluster/2/46/ar
+EG,Egypt,مصر,EGP,"Volks Wagen","فولكس فاجن",11,2150000,1825000,2487500,2024,2026-12-27,https://branchcar.com/market/cluster/2/48/ar
+EG,Egypt,مصر,EGP,Fiat,فيات,11,200000,135000,827500,2019,2026-12-27,https://branchcar.com/market/cluster/2/15/ar
+AE,Emirates,الإمارات,AED,Genesis,جينيسيس,11,55000,40000,115000,2020,2026-12-27,https://branchcar.com/market/cluster/3/220/ar
+AE,Emirates,الإمارات,AED,GAC,"جي أي سي",11,59900,49400,64900,2024,2026-12-27,https://branchcar.com/market/cluster/3/159/ar
+QA,Qatar,قطر,QAR,Nissan,نيسان,11,30000,13750,59000,2013,2026-12-27,https://branchcar.com/market/cluster/5/31/ar
+JO,Jordan,الأردن,JOD,Chevorlet,شيفروليه,11,13950,10750,19750,2018,2026-12-27,https://branchcar.com/market/cluster/6/9/ar
+BH,Bahrain,البحرين,BHD,"Mercedes Benz","مرسيدس بنز",11,7900,3575,15400,2014,2026-12-27,https://branchcar.com/market/cluster/8/212/ar
+BH,Bahrain,البحرين,BHD,Chevorlet,شيفروليه,11,4500,3550,5375,2016,2026-12-27,https://branchcar.com/market/cluster/8/9/ar
+YE,Yemen,اليمن,YER,"Mercedes Benz","مرسيدس بنز",11,996699,800000,1000000,2006,2026-12-27,https://branchcar.com/market/cluster/11/212/ar
+LY,Libya,ليبيا,LYD,Mazda,مازدا,11,9999,7600,17400,2002,2026-12-27,https://branchcar.com/market/cluster/13/27/ar
+LB,Lebanon,لبنان,USD,Cadillac,كاديلاك,11,18999,9750,32750,2016,2026-12-27,https://branchcar.com/market/cluster/9/7/ar
+LB,Lebanon,لبنان,USD,Changan,شانجان,11,29500,10250,29750,2026,2026-12-27,https://branchcar.com/market/cluster/9/90/ar
+SA,"Saudi Arabia",السعودية,SAR,Mercedes,مرسيدس,10,49000,40000,116000,2015,2026-12-27,https://branchcar.com/market/cluster/1/28/ar
+EG,Egypt,مصر,EGP,Daewoo,دايو,10,185000,60250,246250,2003,2026-12-27,https://branchcar.com/market/cluster/2/12/ar
+EG,Egypt,مصر,EGP,Rox,روكس,10,4140000,3487500,4300000,2027,2026-12-27,https://branchcar.com/market/cluster/2/239/ar
+AE,Emirates,الإمارات,AED,Renault,رينو,10,38300,18000,53375,2021,2026-12-27,https://branchcar.com/market/cluster/3/37/ar
+AE,Emirates,الإمارات,AED,Changan,شانجان,10,60950,55625,67999,2026,2026-12-27,https://branchcar.com/market/cluster/3/90/ar
+AE,Emirates,الإمارات,AED,Mazda,مازدا,10,55000,28875,59625,2021,2026-12-27,https://branchcar.com/market/cluster/3/27/ar
+JO,Jordan,الأردن,JOD,Lexus,لكزس,10,20800,13900,24975,2022,2026-12-27,https://branchcar.com/market/cluster/6/25/ar
+JO,Jordan,الأردن,JOD,Dodge,دودج,10,20000,14650,29600,2019,2026-12-27,https://branchcar.com/market/cluster/6/14/ar
+BH,Bahrain,البحرين,BHD,Hyundai,هيونداي,10,3500,3088,4100,2017,2026-12-27,https://branchcar.com/market/cluster/8/19/ar
+BH,Bahrain,البحرين,BHD,Mitsubishi,ميتسوبيشي,10,4325,2675,4950,2020,2026-12-27,https://branchcar.com/market/cluster/8/29/ar
+LY,Libya,ليبيا,LYD,Mitsubishi,ميتسوبيشي,10,30250,13250,42000,2008,2026-12-27,https://branchcar.com/market/cluster/13/29/ar
+LY,Libya,ليبيا,LYD,Renault,رينو,10,22250,9875,99999,2003,2026-12-27,https://branchcar.com/market/cluster/13/37/ar
+LY,Libya,ليبيا,LYD,others,أخرى,10,5800,2250,29375,2022,2026-12-27,https://branchcar.com/market/cluster/13/110/ar
+YE,Yemen,اليمن,USD,others,أخرى,10,675878,406779,876138,2015,2026-12-27,https://branchcar.com/market/cluster/11/110/ar
+TN,Tunisia,تونس,TND,Fiat,فيات,10,28250,20750,35625,2018,2026-12-27,https://branchcar.com/market/cluster/17/15/ar
+SA,"Saudi Arabia",السعودية,SAR,Baic,بايك,9,58250,48415,93150,2026,2026-12-27,https://branchcar.com/market/cluster/1/148/ar
+SA,"Saudi Arabia",السعودية,SAR,Chrysler,كرايسلر,9,45000,28000,64000,2015,2026-12-27,https://branchcar.com/market/cluster/1/10/ar
+EG,Egypt,مصر,EGP,Cupra,كوبرا,9,2310000,2000000,2450000,2026,2026-12-27,https://branchcar.com/market/cluster/2/210/ar
+EG,Egypt,مصر,EGP,SEAT,سيات,9,1320000,850000,1350000,2026,2026-12-27,https://branchcar.com/market/cluster/2/42/ar
+EG,Egypt,مصر,EGP,Ford,فورد,9,650000,470000,800000,2017,2026-12-27,https://branchcar.com/market/cluster/2/16/ar
+JO,Jordan,الأردن,JOD,Honda,هوندا,9,10950,4300,13300,2017,2026-12-27,https://branchcar.com/market/cluster/6/1/ar
+IQ,Iraq,العراق,IQD,Chevorlet,شيفروليه,9,8200000,6500000,12000000,2011,2026-12-27,https://branchcar.com/market/cluster/7/9/ar
+BH,Bahrain,البحرين,BHD,Jeep,جيب,9,5800,2800,8900,2016,2026-12-27,https://branchcar.com/market/cluster/8/22/ar
+BH,Bahrain,البحرين,BHD,Volkswagen,فولكسفاغن,9,5500,2500,5900,2019,2026-12-27,https://branchcar.com/market/cluster/8/213/ar
+OM,Oman,"سلطنة عمان",OMR,Porsche,بورش,9,7350,4500,27500,2015,2026-12-27,https://branchcar.com/market/cluster/12/35/ar
+LY,Libya,ليبيا,LYD,Suzuki,سوزوكي,9,21000,2000,86500,2020,2026-12-27,https://branchcar.com/market/cluster/13/46/ar
+LB,Lebanon,لبنان,USD,Maserati,مازيراتي,9,35000,28500,38999,2016,2026-12-27,https://branchcar.com/market/cluster/9/98/ar
+LB,Lebanon,لبنان,USD,Fiat,فيات,9,11500,10500,16500,2016,2026-12-27,https://branchcar.com/market/cluster/9/15/ar
+PS,Palestine,فلسطين,ILS,Mazda,مازدا,9,23000,7000,35000,2009,2026-12-27,https://branchcar.com/market/cluster/16/27/ar
+PS,Palestine,فلسطين,ILS,others,أخرى,9,12000,6000,20000,2023,2026-12-27,https://branchcar.com/market/cluster/16/110/ar
+PS,Palestine,فلسطين,ILS,Honda,هوندا,9,28000,25000,31000,2008,2026-12-27,https://branchcar.com/market/cluster/16/1/ar
+SA,"Saudi Arabia",السعودية,SAR,"Rolls Royce","رولز رويس",8,495000,206250,1047500,2018,2026-12-27,https://branchcar.com/market/cluster/1/38/ar
+SA,"Saudi Arabia",السعودية,SAR,Porsche,بورش,8,240000,40750,848750,2020,2026-12-27,https://branchcar.com/market/cluster/1/35/ar
+SA,"Saudi Arabia",السعودية,SAR,others,أخرى,8,21500,13750,70125,2026,2026-12-27,https://branchcar.com/market/cluster/1/110/ar
+SA,"Saudi Arabia",السعودية,SAR,Cadillac,كاديلاك,8,68000,40000,90000,2016,2026-12-27,https://branchcar.com/market/cluster/1/7/ar
+EG,Egypt,مصر,EGP,Changan,شانجان,8,617500,475000,956250,2023,2026-12-27,https://branchcar.com/market/cluster/2/90/ar
+EG,Egypt,مصر,EGP,Soueast,ساويست,8,1210000,1090000,1455000,2027,2026-12-27,https://branchcar.com/market/cluster/2/100/ar
+EG,Egypt,مصر,EGP,Citroen,ستروين,8,1205000,927500,1573750,2026,2026-12-27,https://branchcar.com/market/cluster/2/8/ar
+AE,Emirates,الإمارات,AED,MG,"ام جي",8,39500,37225,43750,2024,2026-12-27,https://branchcar.com/market/cluster/3/91/ar
+AE,Emirates,الإمارات,AED,"Alfa Romeo","ألفا روميو",8,69900,69900,84950,2024,2026-12-27,https://branchcar.com/market/cluster/3/4/ar
+KW,Kuwait,الكويت,KWD,Toyota,تويوتا,8,3350,2400,5075,2016,2026-12-27,https://branchcar.com/market/cluster/4/47/ar
+JO,Jordan,الأردن,JOD,Tesla,تسلا,8,21299,19875,23500,2021,2026-12-27,https://branchcar.com/market/cluster/6/150/ar
+IQ,Iraq,العراق,IQD,Hyundai,هيونداي,8,5750000,1410000,12350000,2017,2026-12-27,https://branchcar.com/market/cluster/7/19/ar
+IQ,Iraq,العراق,IQD,Toyota,تويوتا,8,6249983,2187500,11275750,2018,2026-12-27,https://branchcar.com/market/cluster/7/47/ar
+BH,Bahrain,البحرين,BHD,LandRover,"لاند روفر",8,7750,2138,11188,2016,2026-12-27,https://branchcar.com/market/cluster/8/39/ar
+YE,Yemen,اليمن,YER,Mitsubishi,ميتسوبيشي,8,2005000,587500,4000000,2003,2026-12-27,https://branchcar.com/market/cluster/11/29/ar
+OM,Oman,"سلطنة عمان",OMR,Changan,شانجان,8,5500,4938,6475,2025,2026-12-27,https://branchcar.com/market/cluster/12/90/ar
+LY,Libya,ليبيا,LYD,Opel,أوبل,8,16500,10250,26750,2005,2026-12-27,https://branchcar.com/market/cluster/13/32/ar
+MA,Morocco,المغرب,MAD,Cupra,كوبرا,8,335000,323750,365500,2024,2026-12-27,https://branchcar.com/market/cluster/15/210/ar
+MA,Morocco,المغرب,MAD,Jaguar,جاجوار,8,196000,171250,250000,2018,2026-12-27,https://branchcar.com/market/cluster/15/21/ar
+MA,Morocco,المغرب,MAD,Mitsubishi,ميتسوبيشي,8,149500,114500,199750,2017,2026-12-27,https://branchcar.com/market/cluster/15/29/ar
+TN,Tunisia,تونس,TND,Toyota,تويوتا,8,54000,36600,95750,2021,2026-12-27,https://branchcar.com/market/cluster/17/47/ar
+PS,Palestine,فلسطين,ILS,Iveco,إيفيكو,8,35000,30000,61250,2012,2026-12-27,https://branchcar.com/market/cluster/16/128/ar
