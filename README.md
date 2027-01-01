@@ -27,3 +27,7 @@ Open, outlier-cleaned **2026 automotive price benchmarks** covering **15 Arab co
 
 ## License & Citation
 Released under **CC BY 4.0**. Attribution: `Source: BranchCar.com — 2026 Arab World Car Price Benchmarks (https://branchcar.com/ar)`.
+
+## Snapshot & freshness
+
+This repository is a **December 2026 snapshot** (snapshot/updated: 2026-12-27), not a live feed. Figures may have changed since then — check the source site for current values: https://branchcar.com/en
